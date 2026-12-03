@@ -6,7 +6,8 @@
 
 ### About Me
 
-Frontend Developer focused on building A modern personal digital libraryresponsive, scalable, and user-friendly web applications.
+Frontend Developer focused on building A modern personal digital libraryresponsive, scalable, and user-friendly web
+applications.
 
 I enjoy working with modern frontend technologies, clean architecture, and maintainable code. I continuously improve my
 skills through hands-on projects and real-world development experience.
@@ -32,6 +33,7 @@ skills through hands-on projects and real-world development experience.
 <article>
   <h4>
     <img
+    	style="vertical-align: middle;"
       width="20"
       src="./assets/icons/music-pulse-dashboard.svg"
       align="center"
@@ -46,10 +48,12 @@ skills through hands-on projects and real-world development experience.
 <article>
   <h4>
     <img
+    	style="vertical-align: middle;"
       width="20"
       src="./assets/icons/page-flow-library.svg"
+      align="center"
       alt=""
-    />
+    />&nbsp;
     Page Flow - Library
   </h4>
 
@@ -74,10 +78,12 @@ skills through hands-on projects and real-world development experience.
 <article>
   <h4>
     <img
+    	style="vertical-align: middle;"
       width="20"
       src="./assets/icons/quest-market-store.svg"
+      align="center"
       alt=""
-    />
+    />&nbsp;
     Quest Market - Store
   </h4>
 
