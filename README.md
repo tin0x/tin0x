@@ -6,7 +6,7 @@
 
 ### About Me
 
-Frontend Developer focused on building responsive, scalable, and user-friendly web applications.
+Frontend Developer focused on building A modern personal digital libraryresponsive, scalable, and user-friendly web applications.
 
 I enjoy working with modern frontend technologies, clean architecture, and maintainable code. I continuously improve my
 skills through hands-on projects and real-world development experience.
@@ -33,20 +33,6 @@ skills through hands-on projects and real-world development experience.
   <h4>
     <img
       width="20"
-      src="./assets/icons/quest-market-store.svg"
-      align="center"
-      alt=""
-    />&nbsp;
-    Quest Market - Store
-  </h4>
-
-  <p>A modern, responsive web application and digital store.</p>
-</article>
-
-<article>
-  <h4>
-    <img
-      width="20"
       src="./assets/icons/music-pulse-dashboard.svg"
       align="center"
       alt=""
@@ -61,6 +47,20 @@ skills through hands-on projects and real-world development experience.
   <h4>
     <img
       width="20"
+      src="./assets/icons/page-flow-library.svg"
+      alt=""
+    />
+    Page Flow - Library
+  </h4>
+
+  <p>A modern personal digital library.</p>
+</article>
+
+<article>
+  <h4>
+    <img
+			style="vertical-align: middle;"
+      width="20"
       src="./assets/icons/spacehub-tracker.svg"
       align="center"
       alt=""
@@ -74,6 +74,20 @@ skills through hands-on projects and real-world development experience.
 <article>
   <h4>
     <img
+      width="20"
+      src="./assets/icons/quest-market-store.svg"
+      alt=""
+    />
+    Quest Market - Store
+  </h4>
+
+  <p>A modern, responsive web application and digital store.</p>
+</article>
+
+<article>
+  <h4>
+    <img
+			style="vertical-align: middle;"
       width="20"
       src="./assets/icons/weather-now-dashboard.svg"
       align="center"
