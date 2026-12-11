@@ -6,7 +6,7 @@
 
 ### About Me
 
-Frontend Developer focused on building A modern personal digital libraryresponsive, scalable, and user-friendly web
+Frontend Developer focused on building. A modern personal digital library responsive, scalable, and user-friendly web
 applications.
 
 I enjoy working with modern frontend technologies, clean architecture, and maintainable code. I continuously improve my
