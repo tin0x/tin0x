@@ -16,7 +16,7 @@ skills through hands-on projects and real-world development experience.
 
 ### Core Technologies
 
-**Core:** React · TypeScript · JavaScript
+**Core:** Next.js · React · TypeScript · JavaScript
 
 **State Management:** Redux Toolkit · RTK Query
 
